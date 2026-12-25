@@ -1,0 +1,3 @@
+# No required third-party packages — Python 3.9+ standard library only.
+# Optional for terminal QR codes (otherwise install `qrencode` system package):
+#   qrcode>=7.0

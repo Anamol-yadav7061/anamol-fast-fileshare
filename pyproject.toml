@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "anamol-fast-fileshare"
+version = "2.0.0"
+description = "Fast local-network file sharing with QR codes — Termux, Windows, Linux, macOS"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Anamol" }]
+keywords = ["file-share", "lan", "offline", "qr", "hotspot", "transfer", "cross-platform"]
+dependencies = []
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "Operating System :: Android",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: MacOS",
+    "Programming Language :: Python :: 3",
+    "Topic :: Communications :: File Sharing",
+    "Topic :: Utilities",
+]
+
+[project.optional-dependencies]
+qr = ["qrcode>=7.0"]
+
+[project.scripts]
+fileshare = "anamol_fileshare.cli:main"
+fs = "anamol_fileshare.cli:main"
+anamol-share = "anamol_fileshare.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Anamol-yadav7061/anamol-fast-fileshare"
+Repository = "https://github.com/Anamol-yadav7061/anamol-fast-fileshare"
+Issues = "https://github.com/Anamol-yadav7061/anamol-fast-fileshare/issues"
+
+[tool.setuptools]
+packages = ["anamol_fileshare"]
